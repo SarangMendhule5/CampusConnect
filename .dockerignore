@@ -1,0 +1,34 @@
+# Git files
+.git
+.gitignore
+
+# VS Code settings
+.vscode/
+.metadata/
+.settings/
+
+# Build files
+build/
+target/
+dist/
+
+# Java compiled files
+*.class
+
+# WAR files
+*.war
+
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+
+# Environment files
+.env
+.env.*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
